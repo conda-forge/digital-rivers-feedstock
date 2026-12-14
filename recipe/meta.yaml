@@ -1,5 +1,5 @@
 {% set name = "digital-rivers" %}
-{% set version = "0.4.0" %}
+{% set version = "0.6.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/serapeum-org/{{ name }}/archive/refs/tags/{{ version }}.tar.gz
-  sha256: ed374f89b385ef066cf2339db7dd9edc13cf74f0552ce8c5e265ab7130ae4007
+  sha256: b837caf62be325f0ca302442c24298cb3cb61fab528c425ea0d5c1fd8360db0b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: python -m pip install . -vv --no-deps --no-build-isolation
 
